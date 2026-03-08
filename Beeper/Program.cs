@@ -10,7 +10,10 @@ namespace Beeper
     {
         static void Main()
         {
-            Console.WriteLine("1-9 tusları ile muzik calabilirsiniz. ");
+            Console.WriteLine("1-9 tusları ile muzik calabilirsiniz.");
+            Console.WriteLine("You can play music with 1-9 keys on your keyboard.");
+            Console.WriteLine("Cıkmak icin esc/To exit press esc.");
+
             while (true)
             {
                 ConsoleKeyInfo Key = Console.ReadKey(true);
@@ -47,7 +50,7 @@ namespace Beeper
                         break;
 
                     case ConsoleKey.D8:
-                        Console.Beep(523, 500); // Do (üst)
+                        Console.Beep(523, 500); // Do 
                         break;
 
                     case ConsoleKey.D9:

@@ -5,3 +5,10 @@ C:\Users\enesa\OneDrive\Documents\c# dersleri\Odev_1\Beeper\Beeper\obj\Debug\Bee
 C:\Users\enesa\OneDrive\Documents\c# dersleri\Odev_1\Beeper\Beeper\obj\Debug\Beeper.csproj.CoreCompileInputs.cache
 C:\Users\enesa\OneDrive\Documents\c# dersleri\Odev_1\Beeper\Beeper\obj\Debug\Beeper.exe
 C:\Users\enesa\OneDrive\Documents\c# dersleri\Odev_1\Beeper\Beeper\obj\Debug\Beeper.pdb
+C:\Users\enesa\OneDrive\Documents\C# projects\beeper_project\Beeper\Beeper\bin\Debug\Beeper.exe.config
+C:\Users\enesa\OneDrive\Documents\C# projects\beeper_project\Beeper\Beeper\bin\Debug\Beeper.exe
+C:\Users\enesa\OneDrive\Documents\C# projects\beeper_project\Beeper\Beeper\bin\Debug\Beeper.pdb
+C:\Users\enesa\OneDrive\Documents\C# projects\beeper_project\Beeper\Beeper\obj\Debug\Beeper.csproj.AssemblyReference.cache
+C:\Users\enesa\OneDrive\Documents\C# projects\beeper_project\Beeper\Beeper\obj\Debug\Beeper.csproj.CoreCompileInputs.cache
+C:\Users\enesa\OneDrive\Documents\C# projects\beeper_project\Beeper\Beeper\obj\Debug\Beeper.exe
+C:\Users\enesa\OneDrive\Documents\C# projects\beeper_project\Beeper\Beeper\obj\Debug\Beeper.pdb
